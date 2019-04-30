@@ -3686,8 +3686,3 @@ Refer the routing stack [Quagga Command Reference](https://www.quagga.net/docs/q
 
 
 Go Back To [Beginning of the document](#SONiC-COMMAND-LINE-INTERFACE-GUIDE) 
-***
-
-***
-
-***
